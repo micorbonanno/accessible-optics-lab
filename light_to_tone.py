@@ -8,7 +8,7 @@ focal points on an optical bench by ear.
 Hardware:  Raspberry Pi 4 · Adafruit TSL2591 (I2C, addr 0x29) · speaker/buzzer
 Software:  Python 3, pygame, adafruit-circuitpython-tsl2591
 
-Authors:   Mico Bonanno, Dr. Lionel Toker — Cal Poly San Luis Obispo
+Authors:   Mico Bonanno, Dr. Isinsu Baylam, Dr. Sinem Demirci — Cal Poly San Luis Obispo
 License:   MIT
 """
 
