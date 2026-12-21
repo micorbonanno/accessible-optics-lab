@@ -1,4 +1,4 @@
-# Accessible Optics Lab — Light-to-Tone Sonification
+# Design and Development of Low-Cost Accessible Measurement Tools for Optics Laboratories
 
 Code for an accessibility tool used to translate light intensity readings into audible tones, enabling blind and visually impaired students to locate focal points on an optical bench unassisted. 
 
@@ -72,7 +72,7 @@ Press **Ctrl+C** to stop. The script prints the peak lux value and saves `intens
 
 If you use or adapt this system, please cite:
 
-> Bonanno, M., Baylam, I. & Demirci, S. (2027). Accessible Optics: Sonification Tools for Inclusive Physics Labs. Proceedings of ETOP 2027.
+> Bonanno, M., Baylam, I. & Demirci, S. (2027). Design and Development of Low-Cost Accessible Measurement Tools for Optics Laboratories. Proceedings of ETOP 2027.
 ## License
 
 MIT
