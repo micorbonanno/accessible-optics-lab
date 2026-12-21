@@ -1,0 +1,5 @@
+adafruit-circuitpython-tsl2591
+adafruit-blinka
+pygame
+numpy
+matplotlib
