@@ -72,7 +72,7 @@ Press **Ctrl+C** to stop. The script prints the peak lux value and saves `intens
 
 If you use or adapt this system, please cite:
 
-> Bonanno, M. & Toker, I. (2027). *Accessible Optics: Sonification Tools for Inclusive Physics Labs.* Proceedings of ETOP 2027.
+> Bonanno, M. , Baylam, I. & Demirci , S. (2027). *Accessible Optics: Sonification Tools for Inclusive Physics Labs.* Proceedings of ETOP 2027.
 
 ## License
 
