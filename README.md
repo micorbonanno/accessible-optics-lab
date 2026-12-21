@@ -1,6 +1,6 @@
 # Accessible Optics Lab — Light-to-Tone Sonification
 
-Real-time sonification system that converts light intensity readings into audible tones, enabling blind and visually impaired students to locate focal points on an optical bench by ear.
+Code for an accessibility tool used to translate light intensity readings into audible tones, enabling blind and visually impaired students to locate focal points on an optical bench unassisted. 
 
 Built as part of a physics education research project at Cal Poly San Luis Obispo.
 
@@ -61,7 +61,7 @@ python light_to_tone.py --gain low --max-lux 2000
 
 Press **Ctrl+C** to stop. The script prints the peak lux value and saves `intensity_profile.png` with the peak marked.
 
-## How It Works
+## Functionality 
 
 1. The TSL2591 reads lux at ~10 Hz.
 2. Each reading is linearly mapped to a frequency (200–1200 Hz by default).
@@ -72,7 +72,7 @@ Press **Ctrl+C** to stop. The script prints the peak lux value and saves `intens
 
 If you use or adapt this system, please cite:
 
-> Bonanno, M. & Toker, L. (2027). *Accessible Optics: Sonification Tools for Inclusive Physics Labs.* Proceedings of ETOP 2027.
+> Bonanno, M. & Toker, I. (2027). *Accessible Optics: Sonification Tools for Inclusive Physics Labs.* Proceedings of ETOP 2027.
 
 ## License
 
